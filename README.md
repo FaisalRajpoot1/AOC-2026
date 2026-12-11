@@ -43,6 +43,7 @@ Day 7 part 2 also needs `numpy` (Colab already has it).
 | 8 | Growing password string | Trace each letter back to the seed |
 | 9 | Broken circuit board | Rule out shapes until only one fits |
 | 10 | Robots to shelters | Cheapest way to give each robot its own shelter; part 2 uses A* search over all robots at once |
+| 11 | Warehouse logistics program | Run the program line by line |
 
 ## Inputs
 
