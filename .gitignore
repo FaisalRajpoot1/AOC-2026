@@ -1,0 +1,6 @@
+# puzzle inputs stay private
+day*-part*.txt
+
+# python and colab clutter
+__pycache__/
+.ipynb_checkpoints/
