@@ -44,6 +44,7 @@ Day 7 part 2 also needs `numpy` (Colab already has it).
 | 9 | Broken circuit board | Rule out shapes until only one fits |
 | 10 | Robots to shelters | Cheapest way to give each robot its own shelter; part 2 uses A* search over all robots at once |
 | 11 | Warehouse logistics program | Run the program line by line; part 2 works backwards from the answer with ranges of values |
+| 12 | Recursive workshop | The map is too big to build, so each block only keeps the steps between its edge doors; part 2 has no puzzle |
 
 ## Inputs
 
